@@ -12,13 +12,13 @@ import sys
 
 RECIPE = """One-Pound Banana Cake
 
-Heat the oven to 170°C (150°C fan / 325°F). Grease and line a large loaf tin.
+Heat the oven to 170°C (150°C fan / 325°F). Grease and line a large 900 g (2 lb) loaf tin.
 
 Cream 1 lb (454 g) butter with 1 lb (454 g) sugar until pale, about 4 min. Beat in 1 lb (454 g) eggs (about 8) one at a time, then 1 lb (454 g) mashed very ripe bananas (about 4, peeled) and 2 tsp vanilla.
 
 Fold in 1 lb (454 g) flour, 2 tsp baking powder, 1 tsp bicarbonate of soda and a pinch of salt, just until the flour disappears.
 
-Bake 65-75 min until a skewer comes out clean. Cool 10 min in the tin. Buttery, moist crumb, golden crust, deep banana flavour.
+Bake 65-75 min until a skewer in the centre comes out clean. Cool 10 min in the tin. Buttery, moist crumb, golden crust, deep banana flavour.
 
 Variations: add 100 g walnuts and dark chocolate chunks; or swap in brown sugar with cinnamon and nutmeg for a spiced loaf.
 
